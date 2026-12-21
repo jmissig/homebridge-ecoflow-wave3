@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import {
-  deviceTypes,
-  type API,
-  type Logging,
-  type MatterAccessory,
-  type MatterAPI,
-  type PlatformConfig,
+import type {
+  API,
+  Logging,
+  MatterAccessory,
+  MatterAPI,
+  PlatformConfig,
 } from 'homebridge';
+import { deviceTypes } from 'homebridge/matter';
 
 import {
   EcoFlowWave3Platform,

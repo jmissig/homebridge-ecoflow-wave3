@@ -4,7 +4,7 @@ import {
   MatterStatus,
   type MatterAccessory,
   type MatterAPI,
-} from 'homebridge';
+} from 'homebridge/matter';
 
 import type { Wave3DeviceConfig } from './ecoflow/config.js';
 import {

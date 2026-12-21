@@ -7,7 +7,7 @@ mode, and fan speed.
 
 ## Requirements
 
-- [Homebridge](https://homebridge.io/) 2.2.1 or newer
+- [Homebridge](https://homebridge.io/) 2.6.0 or newer
 - Node.js 24 or newer
 - An EcoFlow account with each WAVE 3 already added in the EcoFlow app
 - The serial number of each WAVE 3 you want to add

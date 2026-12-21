@@ -1,7 +1,7 @@
 # Current
 
 Ship a reliable, Matter-only Homebridge plugin for the EcoFlow WAVE 3 on
-Homebridge 2.2.1 and newer 2.x releases.
+Homebridge 2.6.0 and newer 2.x releases.
 
 The protocol boundary, command confirmation, coordinator, Matter presentation,
 and primary Apple Home control paths are implemented. Household acceptance has

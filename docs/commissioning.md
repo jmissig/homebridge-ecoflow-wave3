@@ -18,7 +18,7 @@ See [Decision 0003](decisions/0003-matter-only.md).
 1. Record the old EcoFlow accessory's room, scenes, and automations.
 2. Confirm the WAVE 3 is online and controllable in the EcoFlow app.
 3. Confirm the Homebridge runtime account reports Node.js 24 or newer and
-   Homebridge 2.2.1 or newer:
+   Homebridge 2.6.0 or newer:
 
    ```sh
    node --version
@@ -106,7 +106,7 @@ Stop the first run and preserve redacted logs if:
 
 ## If pairing does not appear
 
-- Reconfirm Homebridge 2.2.1 or newer and plugin 0.2.0.
+- Reconfirm Homebridge 2.6.0 or newer and plugin 0.2.0.
 - Reconfirm Matter is enabled and HAP disabled on this child bridge.
 - Reconfirm the platform configuration passes validation and includes an
   explicit WAVE 3 serial.

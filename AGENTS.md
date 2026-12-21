@@ -23,7 +23,7 @@ Underlying philosophy: **software is ephemeral**. Old code should earn its keep.
 
 This project is:
 
-- a Homebridge **2.2.1-or-newer** plugin
+- a Homebridge **2.6.0-or-newer** plugin
 - a contemporary TypeScript project based on the current official Homebridge dynamic-platform plugin template
 - a WAVE 3 integration using EcoFlow's app-facing cloud API, MQTT topics, and protobuf messages where no supported WAVE 3 API exists
 - a clean Matter climate surface over the subset of WAVE 3 behavior that is understood and verified

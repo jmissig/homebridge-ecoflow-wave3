@@ -4,7 +4,7 @@ import { describe, it } from 'node:test';
 import { Endpoint, Environment, MockStorageService, ServerNode } from '@matter/main';
 import { BridgedDeviceBasicInformationServer, DescriptorServer } from '@matter/main/behaviors';
 import { AggregatorEndpoint } from '@matter/main/endpoints/aggregator';
-import { deviceTypes, MatterStatus, type MatterAccessory, type MatterAPI } from 'homebridge';
+import { deviceTypes, MatterStatus, type MatterAccessory, type MatterAPI } from 'homebridge/matter';
 
 import {
   createWave3MatterAccessory,
